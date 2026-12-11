@@ -1,0 +1,2223 @@
+{
+"postings": [
+{
+"id": "A01",
+"title": "Software Development Engineer, Early Career - 2027 (CAN)",
+"company": "amazon",
+"group": "entry",
+"level": "intern/new grad",
+"years": "0",
+"source": "Company careers board"
+},
+{
+"id": "A02",
+"title": "Software Engineering Intern (2027)",
+"company": "databricks",
+"group": "entry",
+"level": "intern/new grad",
+"years": "0",
+"source": "Company careers board"
+},
+{
+"id": "A03",
+"title": "[Summer 2027 Canada] Software Engineer Intern, Engine",
+"company": "roblox",
+"group": "entry",
+"level": "intern/new grad",
+"years": "0",
+"source": "Company careers board"
+},
+{
+"id": "A04",
+"title": "Software Engineer, Metronome Infrastructure",
+"company": "stripe",
+"group": "entry",
+"level": "junior",
+"years": "2",
+"source": "Company careers board"
+},
+{
+"id": "A05",
+"title": "Software Development Engineer",
+"company": "amazon",
+"group": "comparison",
+"level": "experienced",
+"years": "3",
+"source": "Company careers board"
+},
+{
+"id": "A06",
+"title": "Software Development Engineer , AWS CloudWatch",
+"company": "amazon",
+"group": "comparison",
+"level": "experienced",
+"years": "3",
+"source": "Company careers board"
+},
+{
+"id": "A07",
+"title": "Software Development Engineer, Rendering Foundations",
+"company": "amazon",
+"group": "comparison",
+"level": "experienced",
+"years": "3",
+"source": "Company careers board"
+},
+{
+"id": "A08",
+"title": "Software Development Engineer, AWS IAM Identity Center",
+"company": "amazon",
+"group": "comparison",
+"level": "experienced",
+"years": "3",
+"source": "Company careers board"
+},
+{
+"id": "A09",
+"title": "Software Development Engineer, Web Frameworks",
+"company": "amazon",
+"group": "comparison",
+"level": "experienced",
+"years": "3",
+"source": "Company careers board"
+},
+{
+"id": "A10",
+"title": "Data Engineer, Amazon Traffic Engineering",
+"company": "amazon",
+"group": "comparison",
+"level": "experienced",
+"years": "3",
+"source": "Company careers board"
+},
+{
+"id": "A11",
+"title": "Software Engineer (Systems)",
+"company": "kabam",
+"group": "comparison",
+"level": "experienced",
+"years": "3",
+"source": "Company careers board"
+},
+{
+"id": "A12",
+"title": "software developer",
+"company": "Styx",
+"group": "entry",
+"level": "junior",
+"years": "1",
+"source": "Job Bank"
+},
+{
+"id": "A13",
+"title": "software development programmer",
+"company": "Arya Health",
+"group": "entry",
+"level": "junior",
+"years": "2",
+"source": "Job Bank"
+},
+{
+"id": "A14",
+"title": "Web developer",
+"company": "BBX Moving",
+"group": "entry",
+"level": "junior",
+"years": "1",
+"source": "Job Bank"
+},
+{
+"id": "A15",
+"title": "software development programmer",
+"company": "Vancouver Psychology Centre",
+"group": "entry",
+"level": "junior",
+"years": "0",
+"source": "Job Bank"
+},
+{
+"id": "A16",
+"title": "software developer",
+"company": "Corinex",
+"group": "entry",
+"level": "junior",
+"years": "0",
+"source": "Job Bank"
+},
+{
+"id": "A17",
+"title": "front-end Web developer",
+"company": "DCS Technologies Inc.",
+"group": "entry",
+"level": "junior",
+"years": "0",
+"source": "Job Bank"
+},
+{
+"id": "A18",
+"title": "software engineer",
+"company": "Remarcable, Inc.",
+"group": "entry",
+"level": "junior",
+"years": "2",
+"source": "Job Bank"
+},
+{
+"id": "A19",
+"title": "software developer",
+"company": "Genus Capital Management",
+"group": "entry",
+"level": "junior",
+"years": "0",
+"source": "Job Bank"
+},
+{
+"id": "A20",
+"title": "software developer, electronic business (e-business)",
+"company": "MyTutor- AI",
+"group": "entry",
+"level": "junior",
+"years": "2",
+"source": "Job Bank"
+},
+{
+"id": "A21",
+"title": "software developer",
+"company": "BetterPro",
+"group": "entry",
+"level": "junior",
+"years": "2",
+"source": "Job Bank"
+},
+{
+"id": "A22",
+"title": "software developer",
+"company": "Zaber Technologies",
+"group": "entry",
+"level": "junior",
+"years": "0",
+"source": "Job Bank"
+},
+{
+"id": "A23",
+"title": "software developer",
+"company": "Orion Digital",
+"group": "entry",
+"level": "junior",
+"years": "0",
+"source": "Job Bank"
+}
+],
+"skills": [
+{
+"posting_id": "A01",
+"skill": "AI coding tools",
+"category": "Tool / platform",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A01",
+"skill": "AWS / cloud",
+"category": "Cloud / data",
+"type": "preferred",
+"any_of": "1",
+"source": "manual fix",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A01",
+"skill": "Agile",
+"category": "Concept / practice",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A01",
+"skill": "Algorithms",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A01",
+"skill": "C#",
+"category": "Language",
+"type": "required",
+"any_of": "1",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A01",
+"skill": "C++",
+"category": "Language",
+"type": "required",
+"any_of": "1",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A01",
+"skill": "CI/CD",
+"category": "Concept / practice",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A01",
+"skill": "Code review",
+"category": "Concept / practice",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A01",
+"skill": "Data structures",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A01",
+"skill": "Distributed systems",
+"category": "Concept / practice",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A01",
+"skill": "Go",
+"category": "Language",
+"type": "required",
+"any_of": "1",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A01",
+"skill": "Java",
+"category": "Language",
+"type": "required",
+"any_of": "1",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A01",
+"skill": "NoSQL",
+"category": "Cloud / data",
+"type": "preferred",
+"any_of": "1",
+"source": "manual fix",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A01",
+"skill": "Object-oriented design",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A01",
+"skill": "Python",
+"category": "Language",
+"type": "required",
+"any_of": "1",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A01",
+"skill": "Rust",
+"category": "Language",
+"type": "required",
+"any_of": "1",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A01",
+"skill": "SDLC",
+"category": "Concept / practice",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A01",
+"skill": "SQL",
+"category": "Language",
+"type": "preferred",
+"any_of": "1",
+"source": "manual fix",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A01",
+"skill": "TypeScript",
+"category": "Language",
+"type": "required",
+"any_of": "1",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A02",
+"skill": "Algorithms",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A02",
+"skill": "C++",
+"category": "Language",
+"type": "required",
+"any_of": "1",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A02",
+"skill": "Data structures",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A02",
+"skill": "Java",
+"category": "Language",
+"type": "required",
+"any_of": "1",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A02",
+"skill": "Object-oriented design",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A02",
+"skill": "Python",
+"category": "Language",
+"type": "required",
+"any_of": "1",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A03",
+"skill": "3D math",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A03",
+"skill": "C++",
+"category": "Language",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A03",
+"skill": "Computer graphics",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A03",
+"skill": "DirectX",
+"category": "Framework / library",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A03",
+"skill": "Metal",
+"category": "Framework / library",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A03",
+"skill": "Numerical methods",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A03",
+"skill": "OpenGL",
+"category": "Framework / library",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A03",
+"skill": "Physics simulation",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A03",
+"skill": "Vulkan",
+"category": "Framework / library",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "intern/new grad"
+},
+{
+"posting_id": "A04",
+"skill": "AWS / cloud",
+"category": "Cloud / data",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A04",
+"skill": "Backend development",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A04",
+"skill": "C++",
+"category": "Language",
+"type": "required",
+"any_of": "1",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A04",
+"skill": "Databases",
+"category": "Cloud / data",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A04",
+"skill": "Distributed systems",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A04",
+"skill": "Event-driven architecture",
+"category": "Concept / practice",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A04",
+"skill": "Go",
+"category": "Language",
+"type": "required",
+"any_of": "1",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A04",
+"skill": "Java",
+"category": "Language",
+"type": "required",
+"any_of": "1",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A04",
+"skill": "Kubernetes / containers",
+"category": "Tool / platform",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A04",
+"skill": "Observability / monitoring",
+"category": "Tool / platform",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A05",
+"skill": "Code review",
+"category": "Concept / practice",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A05",
+"skill": "Design patterns",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A05",
+"skill": "Generative AI / agents",
+"category": "Cloud / data",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A05",
+"skill": "System design",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A05",
+"skill": "Testing",
+"category": "Concept / practice",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A06",
+"skill": "Agile",
+"category": "Concept / practice",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A06",
+"skill": "Design patterns",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A06",
+"skill": "Distributed systems",
+"category": "Concept / practice",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A06",
+"skill": "System design",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A07",
+"skill": "Code review",
+"category": "Concept / practice",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A07",
+"skill": "Design patterns",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A07",
+"skill": "Generative AI / agents",
+"category": "Cloud / data",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A07",
+"skill": "Linting",
+"category": "Tool / platform",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A07",
+"skill": "System design",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A07",
+"skill": "Testing",
+"category": "Concept / practice",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A08",
+"skill": "Design patterns",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A08",
+"skill": "System design",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A09",
+"skill": "Code review",
+"category": "Concept / practice",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A09",
+"skill": "Design patterns",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A09",
+"skill": "Git / version control",
+"category": "Tool / platform",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A09",
+"skill": "Java",
+"category": "Language",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A09",
+"skill": "SDLC",
+"category": "Concept / practice",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A09",
+"skill": "System design",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A09",
+"skill": "Testing",
+"category": "Concept / practice",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A10",
+"skill": "AWS Glue",
+"category": "Cloud / data",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A10",
+"skill": "AWS Lambda",
+"category": "Cloud / data",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A10",
+"skill": "Data modeling",
+"category": "Cloud / data",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A10",
+"skill": "Data warehousing",
+"category": "Cloud / data",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A10",
+"skill": "EMR",
+"category": "Cloud / data",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A10",
+"skill": "ETL / data pipelines",
+"category": "Cloud / data",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A10",
+"skill": "Flink",
+"category": "Cloud / data",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A10",
+"skill": "IAM",
+"category": "Cloud / data",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A10",
+"skill": "Java",
+"category": "Language",
+"type": "required",
+"any_of": "1",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A10",
+"skill": "Kafka",
+"category": "Cloud / data",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A10",
+"skill": "Kinesis",
+"category": "Cloud / data",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A10",
+"skill": "NoSQL",
+"category": "Cloud / data",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A10",
+"skill": "Node.js",
+"category": "Framework / library",
+"type": "required",
+"any_of": "1",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A10",
+"skill": "OpenSearch",
+"category": "Cloud / data",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A10",
+"skill": "Python",
+"category": "Language",
+"type": "required",
+"any_of": "1",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A10",
+"skill": "Redshift",
+"category": "Cloud / data",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A10",
+"skill": "S3",
+"category": "Cloud / data",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A10",
+"skill": "Scala",
+"category": "Language",
+"type": "required",
+"any_of": "1",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A11",
+"skill": "Android",
+"category": "Tool / platform",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A11",
+"skill": "CI/CD",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A11",
+"skill": "Data mining",
+"category": "Cloud / data",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A11",
+"skill": "Git / version control",
+"category": "Tool / platform",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A11",
+"skill": "Java",
+"category": "Language",
+"type": "required",
+"any_of": "1",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A11",
+"skill": "Jenkins",
+"category": "Tool / platform",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A11",
+"skill": "Linux",
+"category": "Tool / platform",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A11",
+"skill": "Objective-C",
+"category": "Language",
+"type": "required",
+"any_of": "1",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A11",
+"skill": "Perforce",
+"category": "Tool / platform",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A11",
+"skill": "Performance profiling",
+"category": "Concept / practice",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A11",
+"skill": "Shell scripting",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A11",
+"skill": "Swift",
+"category": "Language",
+"type": "required",
+"any_of": "1",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A11",
+"skill": "Unity",
+"category": "Framework / library",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A11",
+"skill": "Windows",
+"category": "Tool / platform",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A11",
+"skill": "iOS",
+"category": "Tool / platform",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A11",
+"skill": "macOS",
+"category": "Tool / platform",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "comparison",
+"level": "experienced"
+},
+{
+"posting_id": "A13",
+"skill": "Agile",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A13",
+"skill": "Angular",
+"category": "Framework / library",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A13",
+"skill": "DevOps",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A13",
+"skill": "Java",
+"category": "Language",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A13",
+"skill": "Jira",
+"category": "Tool / platform",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A13",
+"skill": "Ruby",
+"category": "Language",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A13",
+"skill": "Ruby on Rails",
+"category": "Framework / library",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A13",
+"skill": "SQL",
+"category": "Language",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A16",
+"skill": "C++",
+"category": "Language",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A16",
+"skill": "DevOps",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A16",
+"skill": "Device drivers",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A16",
+"skill": "Embedded / firmware",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A16",
+"skill": "Jenkins",
+"category": "Tool / platform",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A16",
+"skill": "Jira",
+"category": "Tool / platform",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A16",
+"skill": "Linux",
+"category": "Tool / platform",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A16",
+"skill": "MS Office",
+"category": "Tool / platform",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A16",
+"skill": "Networking",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A16",
+"skill": "Perforce",
+"category": "Tool / platform",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A16",
+"skill": "Python",
+"category": "Language",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A16",
+"skill": "Shell scripting",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A16",
+"skill": "Testing",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A16",
+"skill": "Unix",
+"category": "Tool / platform",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A17",
+"skill": "Advanced Custom Fields",
+"category": "Framework / library",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A17",
+"skill": "CSS",
+"category": "Language",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A17",
+"skill": "Elementor",
+"category": "Framework / library",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A17",
+"skill": "HTML",
+"category": "Language",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A17",
+"skill": "JavaScript",
+"category": "Language",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A17",
+"skill": "MySQL",
+"category": "Cloud / data",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A17",
+"skill": "PHP",
+"category": "Language",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A17",
+"skill": "Photoshop",
+"category": "Tool / platform",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A17",
+"skill": "Responsive web design",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A17",
+"skill": "SEO",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A17",
+"skill": "UI/UX design",
+"category": "Concept / practice",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A17",
+"skill": "WooCommerce",
+"category": "Framework / library",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A17",
+"skill": "WordPress",
+"category": "Framework / library",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A18",
+"skill": "Django",
+"category": "Framework / library",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A18",
+"skill": "Docker",
+"category": "Tool / platform",
+"type": "required",
+"any_of": "0",
+"source": "manual fix",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A18",
+"skill": "Full-stack development",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A18",
+"skill": "Git / version control",
+"category": "Tool / platform",
+"type": "required",
+"any_of": "0",
+"source": "manual fix",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A18",
+"skill": "Networking",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A18",
+"skill": "Python",
+"category": "Language",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A18",
+"skill": "REST APIs",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A18",
+"skill": "SQL",
+"category": "Language",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A18",
+"skill": "SaaS",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A19",
+"skill": "C#",
+"category": "Language",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A19",
+"skill": "Python",
+"category": "Language",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A19",
+"skill": "SQL",
+"category": "Language",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A21",
+"skill": "Android",
+"category": "Tool / platform",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A21",
+"skill": "JSON",
+"category": "Language",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A21",
+"skill": "JavaScript",
+"category": "Language",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A21",
+"skill": "Jira",
+"category": "Tool / platform",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A21",
+"skill": "Machine learning",
+"category": "Cloud / data",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A21",
+"skill": "R",
+"category": "Language",
+"type": "required",
+"any_of": "0",
+"source": "manual fix",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A21",
+"skill": "React",
+"category": "Framework / library",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A21",
+"skill": "TypeScript",
+"category": "Language",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A21",
+"skill": "iOS",
+"category": "Tool / platform",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A22",
+"skill": "AI coding tools",
+"category": "Tool / platform",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A22",
+"skill": "AWS / cloud",
+"category": "Cloud / data",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A22",
+"skill": "Algorithms",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A22",
+"skill": "C#",
+"category": "Language",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A22",
+"skill": "C++",
+"category": "Language",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A22",
+"skill": "CI/CD",
+"category": "Concept / practice",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A22",
+"skill": "Code review",
+"category": "Concept / practice",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A22",
+"skill": "Data structures",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A22",
+"skill": "Design patterns",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A22",
+"skill": "Electron",
+"category": "Framework / library",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A22",
+"skill": "Embedded / firmware",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A22",
+"skill": "Go",
+"category": "Language",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A22",
+"skill": "Java",
+"category": "Language",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A22",
+"skill": "JavaScript",
+"category": "Language",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A22",
+"skill": "Matlab",
+"category": "Language",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A22",
+"skill": "Python",
+"category": "Language",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A22",
+"skill": "React",
+"category": "Framework / library",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A22",
+"skill": "Redux",
+"category": "Framework / library",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A22",
+"skill": "Swift",
+"category": "Language",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A22",
+"skill": "Testing",
+"category": "Concept / practice",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A22",
+"skill": "TypeScript",
+"category": "Language",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A23",
+"skill": "AI coding tools",
+"category": "Tool / platform",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A23",
+"skill": "AWS Lambda",
+"category": "Cloud / data",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A23",
+"skill": "ArgoCD",
+"category": "Tool / platform",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A23",
+"skill": "CI/CD",
+"category": "Concept / practice",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A23",
+"skill": "Event-driven architecture",
+"category": "Concept / practice",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A23",
+"skill": "Jest",
+"category": "Framework / library",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A23",
+"skill": "Kubernetes / containers",
+"category": "Tool / platform",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A23",
+"skill": "Microservices",
+"category": "Concept / practice",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A23",
+"skill": "MySQL",
+"category": "Cloud / data",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A23",
+"skill": "Next.js",
+"category": "Framework / library",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A23",
+"skill": "Node.js",
+"category": "Framework / library",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A23",
+"skill": "Observability / monitoring",
+"category": "Tool / platform",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A23",
+"skill": "PostgreSQL",
+"category": "Cloud / data",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A23",
+"skill": "Python",
+"category": "Language",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A23",
+"skill": "REST APIs",
+"category": "Concept / practice",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A23",
+"skill": "RabbitMQ",
+"category": "Cloud / data",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A23",
+"skill": "React",
+"category": "Framework / library",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A23",
+"skill": "React Native",
+"category": "Framework / library",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A23",
+"skill": "Redis",
+"category": "Cloud / data",
+"type": "mentioned",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A23",
+"skill": "Ruby on Rails",
+"category": "Framework / library",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A23",
+"skill": "SQS",
+"category": "Cloud / data",
+"type": "preferred",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+},
+{
+"posting_id": "A23",
+"skill": "TypeScript",
+"category": "Language",
+"type": "required",
+"any_of": "0",
+"source": "ai",
+"group": "entry",
+"level": "junior"
+}
+]
+}

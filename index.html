@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Skills Do Vancouver Entry-Level Developer Jobs Ask For?</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="data.js"></script>
+<script src="validation.js" onerror="window.VALIDATION = null"></script>
+</head>
+<body>
+<header>
+  <p class="kicker">IAT 111 final project · data collected 4 Dec 2026</p>
+  <h1>What skills do Vancouver entry-level developer jobs ask for?</h1>
+  <p class="lede">An analysis of <span id="n-entry"></span> entry-level postings (≤ 2 years of required experience) in Metro Vancouver,
+    compared with <span id="n-comp"></span> experienced postings (3+ years). Skills were extracted with AI and checked by hand.</p>
+</header>
+
+<section class="tiles" id="tiles"></section>
+
+<section>
+  <h2>Findings</h2>
+  <!-- Findings are written by me after reading the charts; numbers are filled in from the data by app.js -->
+  <ol class="findings" id="findings"></ol>
+</section>
+
+<section>
+  <h2>Most requested skills</h2>
+  <div class="filters">
+    <label>Postings
+      <select id="f-group">
+        <option value="entry">Entry-level (≤ 2 yrs)</option>
+        <option value="comparison">Experienced (3+ yrs)</option>
+        <option value="all">All</option>
+      </select></label>
+    <label>Level
+      <select id="f-level">
+        <option value="all">All entry levels</option>
+        <option value="intern/new grad">Intern / new grad</option>
+        <option value="junior">Junior</option>
+      </select></label>
+    <label>Category
+      <select id="f-cat"><option value="all">All categories</option></select></label>
+    <label>Count
+      <select id="f-type">
+        <option value="any">Any mention</option>
+        <option value="required">Required only</option>
+      </select></label>
+  </div>
+  <p class="note" id="sel-note"></p>
+  <div class="chart-box tall"><canvas id="c-top"></canvas></div>
+  <p class="note">Bar length = share of the selected postings that name the skill. Colour shows how it was listed:
+    <b class="k-req">required</b>, <b class="k-pref">preferred / nice-to-have</b>, or <b class="k-men">only mentioned in the duties</b>.
+    “Any of: Java, Python, C++…” lists are counted as required for each language.</p>
+</section>
+
+<section>
+  <h2>Entry-level vs experienced: what kind of skill?</h2>
+  <div class="chart-box"><canvas id="c-cat"></canvas></div>
+  <p class="note">Share of all skill mentions in each group that fall into each category.
+    Read with care: 14 of the experienced group's 17 “Cloud / data” mentions come from a single data-engineer posting, and most experienced (Amazon) postings name no language at all — they ask for “at least one programming language” plus design and architecture experience.</p>
+</section>
+
+<section>
+  <h2>Method &amp; validation</h2>
+  <div class="cols">
+    <div>
+      <h3>How the data was made</h3>
+      <ol>
+        <li><b>Collect.</b> Public postings from company career boards (Amazon, Databricks, Roblox, Stripe, Kabam) and the Government of Canada Job Bank, located in Metro Vancouver. LinkedIn and Indeed were not scraped (terms of use).</li>
+        <li><b>Filter.</b> “Entry-level” = required experience ≤ 2 years, read from the qualifications — not from the job title. 34 of 35 Amazon postings titled just “Software Development Engineer” required 3+ years, so titles were not reliable.</li>
+        <li><b>Extract.</b> Claude read each posting and listed technical skills as required / preferred / mentioned.</li>
+        <li><b>Normalise.</b> An alias table merges spellings (React.js → React, NodeJS → Node.js) and assigns categories.</li>
+        <li><b>Check.</b> See the right-hand column.</li>
+        <li><b>Correct.</b> Six skills the AI missed and my manual check found (SQL, NoSQL and AWS in one posting, Git and Docker in another, R in a third) were added back by hand. The AI's original output is kept separately so the accuracy numbers describe the AI, not the corrected data.</li>
+      </ol>
+    </div>
+    <div>
+      <h3>Accuracy checks</h3>
+      <div id="validation"></div>
+      <h3>Limits</h3>
+      <ul>
+        <li>Only 10 of the 23 postings were checked by hand, so the other 13 may contain similar misses.</li>
+        <li>Small sample (<span id="n-all"></span> postings, one week in December — few internships are open then).</li>
+        <li>Many Job Bank postings use a government template with a short or empty skills list; <span id="n-empty"></span> entry postings name no specific technology.</li>
+        <li>Some Job Bank entries are summaries of postings on other sites and may be cut short.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Postings used</h2>
+  <div class="table-wrap"><table id="t-posts">
+    <thead><tr><th>ID</th><th>Title</th><th>Employer</th><th>Group</th><th>Level</th><th>Min. years</th><th>Source</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+</section>
+
+<footer>Made by Brian Park for IAT 111 (SFU, Fall 2026). Posting text is not republished here; IDs refer to my local copies.</footer>
+<script src="app.js"></script>
+</body>
+</html>
